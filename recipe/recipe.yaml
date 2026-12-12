@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.7.2"
+  version: "0.8.0"
 
 package:
   name: shinychat
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/shinychat/shinychat-${{ version }}.tar.gz
-  sha256: de83aa829ef84c86f69dd9b76647d5630090264b5be977a2d2fe8ee37dbd71c0
+  sha256: 210fb022464d2e70d57c1b78bc6e70b39595da16f299b2fe4a29b42d6e0f6249
 
 build:
   number: 0
